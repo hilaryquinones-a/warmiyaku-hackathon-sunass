@@ -1,0 +1,8 @@
+prioridad,motivo_diagnostico,count
+Sin anomalía evaluable,EVALUABLE,683
+Media,EVALUABLE,99
+Alta,EVALUABLE,100
+Datos insuficientes,DIAS_HISTORICOS_INSUFICIENTES,16
+Datos insuficientes,DIAS_ACTUALES_INSUFICIENTES,126
+Referencia cero: revisión,REFERENCIA_CERO_REVISAR,342
+Datos insuficientes,SIN_INTERVALOS_ACTUALES_0_A_9H,87

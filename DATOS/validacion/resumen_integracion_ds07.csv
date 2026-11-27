@@ -1,0 +1,14 @@
+﻿indicador,cantidad
+filas_ds07_originales,24348
+filas_despues_cruce,24348
+ids_alarma_duplicados,0
+pares_duplicados_ds06,0
+alarmas_sin_coincidencia_ds06,0
+alarmas_sin_lecturas_ds05,11
+suministros_ds07_distintos,1431
+suministros_ds07_sin_lecturas_ds05,8
+alarmas_t03_t04_t05,21727
+alarmas_con_fecha_invalida,0
+alarmas_abiertas,6788
+alarmas_cerradas,17560
+filas_resumen_suministro_mes,3624

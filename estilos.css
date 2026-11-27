@@ -1,0 +1,569 @@
+:root {
+    --azul: #0687CD;
+    --azul-claro: #5FAFE1;
+    --verde: #15983A;
+    --verde-medio: #3EA245;
+    --verde-claro: #6CB559;
+    --fondo: #F7FBFD;
+    --borde: #D8EAF5;
+    --texto: #18354A;
+}
+
+/* CONFIGURACIÓN GENERAL */
+html, body, [class*="css"] {
+    font-family: Arial, 'Segoe UI', sans-serif;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: var(--fondo);
+}
+
+[data-testid="stMainBlockContainer"],
+.block-container {
+    max-width: 1480px !important;
+    padding-top: 3.5rem !important;
+    padding-bottom: 0.5rem !important;
+    padding-left: 1.1rem !important;
+    padding-right: 1.1rem !important;
+}
+
+/* Espaciado entre elementos */
+[data-testid="stVerticalBlock"] {
+    gap: 0.45rem !important;
+}
+
+[data-testid="stHorizontalBlock"] {
+    gap: 0.65rem !important;
+}
+
+[data-testid="stPlotlyChart"] {
+    margin: 0 !important;
+}
+
+/* BARRA LATERAL */
+[data-testid="stSidebar"] {
+    background: #EAF5FC !important;
+    min-width: 205px !important;
+    max-width: 220px !important;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1.1rem;
+}
+
+[data-testid="stSidebarContent"] {
+    padding: 0 0.75rem !important;
+}
+
+[data-testid="stSidebarCollapseButton"] {
+    display: flex !important;
+    visibility: visible !important;
+}
+
+.gu-side-brand {
+    padding: 24px 3px 16px;
+    color: var(--azul);
+}
+
+.gu-side-brand b {
+    display: block;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.gu-side-brand span {
+    font-size: 12px;
+    color: #56798F;
+}
+
+.gu-side-sep {
+    height: 1px;
+    background: #C7DFED;
+    margin: 12px 0 16px;
+}
+
+.gu-nav {
+    font-size: 14px;
+    line-height: 2.55;
+    color: var(--texto);
+    padding-left: 7px;
+}
+
+.gu-nav .active {
+    font-weight: 750;
+    background: #CDE9F9;
+    color: #056DA8;
+    border-radius: 7px;
+    padding-left: 9px;
+    margin-left: -9px;
+}
+
+.gu-side-foot {
+    font-size: 11px;
+    color: #69879A;
+    margin-top: 8px;
+}
+
+
+/* FRANJA PRINCIPAL: WARMIYAKU */
+.gu-head {
+    background: #0687CD;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: 0.1px;
+    white-space: normal;
+    margin: 0 0 10px 0;
+    min-height: 0;
+    display: block;
+    overflow: visible;
+}
+
+/* FRANJA SECUNDARIA: TABLERO */
+.gu-board-title {
+    background: #5FAFE1;
+    color: #FFFFFF;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-size: 15px;
+    font-weight: 750;
+    line-height: 1.3;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+}
+
+
+/* TARJETAS MÁS COMPACTAS */
+
+.gu-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    width: 97%;
+    margin: 4px auto 8px;
+}
+
+.gu-card {
+    position: relative;
+    background: #FFFFFF;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 8px 11px 4px;
+    height: 48px;
+    min-height: 0;
+    box-sizing: border-box;
+    box-shadow: 0 1px 3px rgba(6, 135, 205, 0.05);
+    overflow: hidden;
+}
+
+.gu-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #5FAFE1;
+}
+
+.gu-card-blue::before {
+    background: #5FAFE1;
+}
+
+.gu-card-green::before {
+    background: #6CB559;
+}
+
+.gu-card-label {
+    font-size: 10px;
+    font-weight: 650;
+    color: #527186;
+    line-height: 1.1;
+    margin: 0 0 1px;
+}
+
+.gu-card-val {
+    font-size: 20px;
+    font-weight: 800;
+    color: #0687CD;
+    line-height: 1;
+    margin: 0;
+}
+
+/* SELECTOR DEL SUMINISTRO */
+[data-testid="stSelectbox"] {
+    margin: 0 !important;
+}
+
+[data-testid="stSelectbox"] label {
+    display: none !important;
+}
+
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div {
+    min-height: 38px !important;
+    height: 38px !important;
+    background: white !important;
+    border: 1px solid var(--borde) !important;
+    border-radius: 9px !important;
+}
+
+
+/* FICHA DEL SUMINISTRO - COMPACTA */
+.gu-supply {
+    background: #EAF5FC;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    padding: 7px 12px;
+    color: var(--texto);
+    margin: 0 0 5px;
+    min-height: 0;
+    height: auto;
+}
+
+.gu-supply h4 {
+    font-size: 14px;
+    font-weight: 750;
+    margin: 0 0 4px;
+    line-height: 1.2;
+    color: #0579B9;
+}
+
+.gu-supply b {
+    font-size: 13px;
+    color: #056DA8;
+}
+
+.gu-supply p {
+    margin: 2px 0;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+/* VARIABLES CONSIDERADAS - COMPACTAS */
+.gu-vars {
+    background: #FFFFFF;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    padding: 7px 12px;
+    min-height: 0;
+    height: auto;
+}
+
+.gu-vars h4 {
+    font-size: 14px;
+    font-weight: 750;
+    margin: 0 0 5px;
+    line-height: 1.2;
+    color: #15983A;
+}
+
+.gu-vars div {
+    font-size: 12px;
+    color: var(--texto);
+    line-height: 1.25;
+    padding: 2px 0;
+}
+
+.gu-vars span {
+    color: #3EA245;
+    padding-right: 6px;
+}
+
+
+/* TABLA DE PRIORIDADES */
+.gu-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--borde);
+    border-radius: 9px;
+    background: white;
+    margin-top: 5px;
+}
+
+.gu-table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    font-size: 12.5px;
+}
+
+.gu-table thead th {
+    background: var(--azul);
+    color: white;
+    text-align: left;
+    font-weight: 750;
+    padding: 9px 12px;
+    height: 37px;
+    white-space: nowrap;
+}
+
+.gu-table tbody td {
+    padding: 8px 12px;
+    height: 45px;
+    border-top: 1px solid #E3EDF4;
+    color: var(--texto);
+    vertical-align: middle;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.gu-table tbody tr:nth-child(even) {
+    background: #F4FAFE;
+}
+
+/* ETIQUETAS DE PRIORIDAD */
+.gu-pill {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-weight: 800;
+    font-size: 12px;
+}
+
+/* Alta: rojo */
+.gu-pill-alta {
+    background: #FDE8E8;
+    color: #BA1D25;
+}
+
+/* Media: naranja */
+.gu-pill-media {
+    background: #FFF0D8;
+    color: #A65B00;
+}
+
+/* Baja: verde oficial */
+.gu-pill-baja {
+    background: #E1F6E9;
+    color: var(--verde);
+}
+
+/* PORCENTAJES DE VARIACIÓN */
+.gu-v-alta {
+    color: #C62828;
+    font-weight: 800;
+}
+
+.gu-v-media {
+    color: #B35E00;
+    font-weight: 800;
+}
+
+.gu-v-baja {
+    color: var(--verde);
+    font-weight: 800;
+}
+
+/* BOTÓN VER HISTORIAL */
+.gu-action {
+    display: inline-block;
+    background: #EAF5FC;
+    color: #0579B9 !important;
+    border: 1px solid var(--azul-claro);
+    border-radius: 7px;
+    text-decoration: none !important;
+    padding: 5px 9px;
+    font-weight: 650;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.gu-action:hover {
+    background: #D3EDFA;
+    color: var(--azul) !important;
+}
+
+/* ADAPTACIÓN A PANTALLAS MÁS PEQUEÑAS */
+@media (max-width: 1150px) {
+    .gu-head {
+        font-size: 15px;
+    }
+
+    .gu-board-title {
+        font-size: 16px;
+    }
+
+    .gu-card {
+        padding: 8px 10px;
+        min-height: 62px;
+    }
+
+    .gu-table {
+        font-size: 11.5px;
+    }
+
+    .gu-table tbody td,
+    .gu-table thead th {
+        padding-left: 7px;
+        padding-right: 7px;
+    }
+}
+
+/* ==========================================
+   AJUSTES FINALES DE WARMIYAKU
+   ========================================== */
+
+/* Mantener visible el encabezado que contiene
+   los controles de navegación de Streamlit */
+[data-testid="stHeader"] {
+    display: flex !important;
+    visibility: visible !important;
+    background: transparent !important;
+}
+
+[data-testid="stToolbar"] {
+    display: none !important;
+}
+
+[data-testid="stDecoration"] {
+    display: none !important;
+}
+
+/* 2. APROVECHAR EL ESPACIO SUPERIOR */
+[data-testid="stMainBlockContainer"],
+.block-container {
+    max-width: 1480px !important;
+    padding-top: 0.8rem !important;
+    padding-bottom: 0.3rem !important;
+    padding-left: 1.1rem !important;
+    padding-right: 1.1rem !important;
+}
+
+/* 3. REDUCIR ESPACIOS VERTICALES */
+[data-testid="stVerticalBlock"] {
+    gap: 0.25rem !important;
+}
+
+.gu-head {
+    margin-bottom: 7px !important;
+}
+
+.gu-board-title {
+    margin-bottom: 5px !important;
+}
+
+.gu-cards {
+    margin-top: 2px !important;
+    margin-bottom: 5px !important;
+}
+
+/* 4. TÍTULOS DE SECCIÓN EN NEGRITA */
+.gu-section {
+    color: #0687CD !important;
+    font-size: 17px !important;
+    font-weight: 800 !important;
+    line-height: 1.3 !important;
+    margin-top: 6px !important;
+    margin-bottom: 5px !important;
+}
+
+/* 5. COMPACTAR LA ZONA DEL GRÁFICO */
+[data-testid="stPlotlyChart"] {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* 6. REDUCIR SEPARACIÓN CON LA TABLA */
+.gu-table-wrap {
+    margin-top: 3px !important;
+}
+
+.gu-table tbody td {
+    height: 40px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+/* SEPARACIÓN ENTRE FRANJAS Y TARJETAS */
+
+.gu-head {
+    margin-bottom: 12px !important;
+}
+
+.gu-board-title {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+}
+
+.gu-cards {
+    margin-top: 0 !important;
+    margin-bottom: 10px !important;
+}
+
+/* MANTENER LAS TARJETAS COMPACTAS */
+.gu-card {
+    height: 48px !important;
+}
+
+
+/* INDICADOR DE ACTUALIZACIÓN EN TIEMPO REAL */
+.gu-live {
+    font-size: 11px;
+    color: #56798F;
+    text-align: right;
+    margin: -6px 4px 4px 0;
+}
+
+.gu-live b {
+    color: #15983A;
+}
+
+
+/* ============================================================
+   CORRECCIONES VISUALES - REFERENCIA PITCH (22-11-2026)
+   No modifica PySpark, los cálculos ni el refresco de datos.
+   ============================================================ */
+
+/* Mantener visibles los controles del menú lateral */
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapsedControl"] {
+    display: flex !important;
+    visibility: visible !important;
+}
+
+/* El estado de actualización ocupa su propia línea, sin
+   montarse sobre las tarjetas de prioridades. */
+.gu-live {
+    position: static !important;
+    float: none !important;
+    display: block !important;
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+    text-align: right !important;
+    margin: 0 4px 5px 0 !important;
+    padding: 0 !important;
+    min-height: 13px;
+}
+
+/* Mantener los encabezados y las tarjetas compactos. */
+.gu-board-title {
+    margin-bottom: 3px !important;
+}
+.gu-cards {
+    margin-top: 0 !important;
+    margin-bottom: 9px !important;
+}
+
+/* Conservar tabla y tarjetas dentro del ancho del panel. */
+.gu-table-wrap { max-width: 100%; }
+.gu-cards { width: 97% !important; }
+
+
+/* WARMIYAKU - ajuste 3: separación del subtítulo respecto del selector.
+   No modifica tamaño de letra ni la altura de las tarjetas. */
+.gu-section-spacer {
+    display: block;
+    height: 12px;
+    width: 100%;
+}
+
+/* Los controles de apertura permiten recuperar el menú lateral. */
+[data-testid="stSidebarCollapsedControl"] {
+    display: flex !important;
+    visibility: visible !important;
+}
