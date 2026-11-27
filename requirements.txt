@@ -1,6 +1,6 @@
 pyspark>=3.5
 streamlit>=1.37
-pandas>=2.0
+pandas>=2.0,<3
 pyarrow>=14
 plotly>=5.18
 openpyxl>=3.1
