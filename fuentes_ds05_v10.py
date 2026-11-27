@@ -7,7 +7,7 @@ import streamlit as st
 BASE = Path(__file__).resolve().parent
 AUDITORIA = BASE/'DATOS'/'validacion'/'ipw_v9_consolidado'/'auditoria_1453_suministros.csv'
 TABLA = BASE/'DATOS'/'validacion'/'ipw_v9_consolidado'/'tabla_tablero_7_columnas_EXPERIMENTAL.csv'
-PARQUET = BASE/'DATOS'/'procesados'/'ds05_ds06_t03_t04_t05'
+PARQUET = BASE/'DATOS'/'PROCESADOS'/'ds05_ds06_t03_t04_t05'
 
 @st.cache_data(show_spinner=False)
 def auditoria_v9(sello: float) -> pd.DataFrame:
